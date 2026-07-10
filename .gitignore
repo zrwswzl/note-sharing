@@ -8,10 +8,19 @@ ai_bff/.env.local
 ai_bff/.env.*.local
 ai_bff/*.log
 
+.venv/
+.venv-*/
+venv/
+
+# Recommendation offline/generated artifacts
+data/
+Login_api/models/
+docker/recommendation-infra/triton/model_repository/*/*/model.onnx
+
 # Local secrets
 API_KEY.txt
-.env
-.env.local
+scripts/seed/.env
+scripts/seed/cache/
 *.key
 *.secret
 
